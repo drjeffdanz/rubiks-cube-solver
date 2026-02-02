@@ -1,0 +1,72 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rubik's Cube Solver</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1> Rubik's Cube Solver</h1>
+            <p>Interactive 3D cube with solving algorithms</p>
+        </header>
+
+        <div class="main-content">
+            <div class="cube-container">
+                <canvas id="cubeCanvas"></canvas>
+                <div class="controls">
+                    <button id="resetBtn" class="btn btn-secondary">Reset Cube</button>
+                    <button id="scrambleBtn" class="btn btn-primary">Scramble</button>
+                    <button id="solveBtn" class="btn btn-success">Solve</button>
+                </div>
+            </div>
+
+            <div class="panel">
+                <div class="section">
+                    <h2>Manual Moves</h2>
+                    <div class="move-buttons">
+                        <button class="move-btn" data-move="R">R</button>
+                        <button class="move-btn" data-move="R'">R'</button>
+                        <button class="move-btn" data-move="L">L</button>
+                        <button class="move-btn" data-move="L'">L'</button>
+                        <button class="move-btn" data-move="U">U</button>
+                        <button class="move-btn" data-move="U'">U'</button>
+                        <button class="move-btn" data-move="D">D</button>
+                        <button class="move-btn" data-move="D'">D'</button>
+                        <button class="move-btn" data-move="F">F</button>
+                        <button class="move-btn" data-move="F'">F'</button>
+                        <button class="move-btn" data-move="B">B</button>
+                        <button class="move-btn" data-move="B'">B'</button>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2>Solution</h2>
+                    <div id="solutionBox" class="solution-box">
+                        <p class="placeholder">Scramble the cube and click "Solve" to see the solution steps</p>
+                    </div>
+                    <div class="solution-stats" id="solutionStats"></div>
+                </div>
+
+                <div class="section">
+                    <h2>Move History</h2>
+                    <div id="historyBox" class="history-box">
+                        <p class="placeholder">Your moves will appear here</p>
+                    </div>
+                    <button id="clearHistoryBtn" class="btn btn-secondary btn-small">Clear History</button>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Use arrow keys to rotate the cube view  Click and drag to rotate</p>
+        </footer>
+    </div>
+
+    <script src="cube.js"></script>
+    <script src="solver.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
